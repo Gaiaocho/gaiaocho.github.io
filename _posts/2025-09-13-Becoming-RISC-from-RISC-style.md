@@ -8,8 +8,6 @@ tags:
   - RISC
   - Verilog
   - Lattice ICE40
-header:
-  teaser: /assets/images/your-image.jpg
 ---
 
 

@@ -7,7 +7,7 @@ tags:
   - ov5640
   - zephyr
 header:
-  teaser: /assets/images/your-image.jpg
+  teaser: /assets/nxp_ov5640.jpg
 ---
 
 # FRDM-MCXN236 and OV5640
