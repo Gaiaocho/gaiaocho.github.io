@@ -5,8 +5,6 @@ categories:
 tags:
   - DSP
   - Zephyr
-header:
-  teaser: /assets/images/your-image.jpg
 ---
 
 #  Filtering Latency - Encountering a Guardian of the Threshold.
