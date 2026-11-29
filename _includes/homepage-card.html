@@ -1,10 +1,12 @@
 
-{% assign category_posts = site.categories[include.category] | sort: "date" | reverse %}
-{% assign post = category_posts | first %}
+{% assign category_posts = site.categories[include.category] %}
 
 <article class="gaia-card">
 
-  {% if post %}
+  {% if category_posts and category_posts.size > 0 %}
+
+    {% assign sorted_posts = category_posts | sort: "date" | reverse %}
+    {% assign post = sorted_posts.first %}
 
     <a href="{{ post.url | relative_url }}" class="gaia-card__image-link">
 
@@ -18,7 +20,7 @@
           loading="lazy">
       {% else %}
         <div class="gaia-card__placeholder">
-          <span>{{ include.heading }}</span>
+          {{ include.heading }}
         </div>
       {% endif %}
 
@@ -49,7 +51,7 @@
   {% else %}
 
     <div class="gaia-card__placeholder">
-      <span>{{ include.heading }}</span>
+      {{ include.heading }}
     </div>
 
     <div class="gaia-card__content">

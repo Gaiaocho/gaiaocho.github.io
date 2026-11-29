@@ -1,4 +1,3 @@
-
 ---
 # Only the main Sass file needs front matter
 search: false
@@ -32,13 +31,13 @@ body {
   color: var(--gaia-text);
 }
 
-#main {
+.layout--gaiaochos-home #main {
   max-width: 100%;
   padding: 0;
   margin: 0;
 }
 
-.page__inner-wrap {
+.layout--gaiaochos-home .page__inner-wrap {
   max-width: 100%;
 }
 

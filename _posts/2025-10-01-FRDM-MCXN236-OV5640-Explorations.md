@@ -1,3 +1,15 @@
+---
+title: "FRDM-MCXN236 and OV5640"
+categories:
+  - Embedded Systems
+tags:
+  - MCXN236
+  - OV5640
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # FRDM-MCXN236 and OV5640
 
 I've had trouble with this set up before, seems to me everytime I try and set up a board
