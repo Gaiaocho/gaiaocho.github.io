@@ -1,10 +1,14 @@
-# main links
+
 main:
-  # - title: "About"
-  #   url: https://mmistakes.github.io/minimal-mistakes/about/
-  # - title: "Sample Posts"
-  #   url: /year-archive/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
+  - title: "Home"
+    url: /
+
+  - title: "Embedded Systems"
+    url: /categories/embedded-systems/
+
+  - title: "FPGA & Digital Design"
+    url: /categories/fpga-digital-design/
+
+  - title: "Computer Architecture"
+    url: /categories/computer-architecture/
+

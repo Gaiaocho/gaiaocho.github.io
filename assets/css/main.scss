@@ -1,9 +1,294 @@
+
 ---
-# Only the main Sass file needs front matter (the dashes are enough)
+# Only the main Sass file needs front matter
 search: false
 ---
 
 @charset "utf-8";
 
-@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
-@import "minimal-mistakes"; // main partials
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* =========================================
+   GAIAOCHOS COLOUR PALETTE
+========================================= */
+
+:root {
+  --gaia-blue: #1B00B5;
+  --gaia-heading: #0800D0;
+  --gaia-grey: #D8DAE5;
+  --gaia-cyan: #00C5F5;
+  --gaia-white: #FFFFFF;
+  --gaia-text: #24243A;
+  --gaia-border: #B8BDCE;
+}
+
+/* =========================================
+   GENERAL
+========================================= */
+
+body {
+  background: var(--gaia-grey);
+  color: var(--gaia-text);
+}
+
+#main {
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.page__inner-wrap {
+  max-width: 100%;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.masthead {
+  background: var(--gaia-blue);
+  border-bottom: 0;
+}
+
+.masthead__inner-wrap {
+  max-width: 1280px;
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+}
+
+.greedy-nav {
+  background: transparent;
+
+  a {
+    color: var(--gaia-white);
+  }
+
+  a:hover {
+    color: var(--gaia-cyan);
+  }
+
+  .visible-links a:before {
+    background: var(--gaia-cyan);
+  }
+
+  .site-title {
+    color: var(--gaia-white);
+    font-weight: 700;
+  }
+}
+
+/* =========================================
+   HOMEPAGE
+========================================= */
+
+.gaia-home {
+  width: 100%;
+}
+
+/* HERO */
+
+.gaia-hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 0, 90, 0.94),
+      rgba(27, 0, 181, 0.65)
+    ),
+    linear-gradient(135deg, #0800D0, #009CF5);
+
+  background-position: center;
+  background-size: cover;
+  color: var(--gaia-white);
+}
+
+.gaia-hero__content {
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+  padding: 65px 30px;
+}
+
+.gaia-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--gaia-cyan);
+  text-transform: uppercase;
+}
+
+.gaia-hero h1 {
+  color: var(--gaia-white);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.gaia-hero__content > p:not(.gaia-eyebrow) {
+  max-width: 650px;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+.gaia-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 13px 25px;
+  background: var(--gaia-cyan);
+  color: #080047 !important;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.gaia-button:hover {
+  background: var(--gaia-white);
+}
+
+/* LATEST POSTS */
+
+.gaia-latest {
+  max-width: 1280px;
+  margin: auto;
+  padding: 65px 30px;
+}
+
+.gaia-section-heading {
+  margin-bottom: 35px;
+}
+
+.gaia-section-heading h2 {
+  color: var(--gaia-heading);
+  font-size: 2rem;
+}
+
+.gaia-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* CARDS */
+
+.gaia-card {
+  background: var(--gaia-white);
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(20, 15, 80, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.gaia-card__image-link {
+  display: block;
+}
+
+.gaia-card__image {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.gaia-card__placeholder {
+  min-height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #1B00B5, #009CF5);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.gaia-card__content {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.gaia-card__category {
+  color: #0800D0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.gaia-card h3 {
+  font-size: 1.25rem;
+  margin: 12px 0;
+}
+
+.gaia-card h3 a {
+  color: var(--gaia-heading);
+}
+
+.gaia-card__content p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.gaia-card__read-more {
+  margin-top: auto;
+  padding-top: 15px;
+  font-weight: 700;
+  color: var(--gaia-heading);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.page__footer {
+  background: var(--gaia-blue);
+  color: var(--gaia-white);
+  margin-top: 0;
+
+  a {
+    color: var(--gaia-white);
+  }
+
+  a:hover {
+    color: var(--gaia-cyan);
+  }
+}
+
+.page__footer-copyright {
+  color: var(--gaia-white);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .gaia-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .gaia-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gaia-hero {
+    min-height: 350px;
+  }
+
+  .gaia-hero__content {
+    padding: 45px 22px;
+  }
+
+  .gaia-latest {
+    padding: 40px 20px;
+  }
+}
+

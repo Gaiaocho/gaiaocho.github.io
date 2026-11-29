@@ -1,0 +1,55 @@
+
+---
+layout: default
+---
+
+<div class="gaia-home">
+
+  <!-- HERO SECTION -->
+  <section class="gaia-hero">
+    <div class="gaia-hero__content">
+      <p class="gaia-eyebrow">TECHNOLOGY · ENGINEERING · DEVELOPMENT</p>
+
+      <h1>Mostly Debugging</h1>
+
+      <p>
+        Exploring embedded systems, FPGA development,
+        computer architecture and the technology
+        that makes it all work.
+      </p>
+
+      <a href="#latest-posts" class="gaia-button">
+        Explore latest articles
+      </a>
+    </div>
+  </section>
+
+  <!-- LATEST ARTICLES -->
+  <section class="gaia-latest" id="latest-posts">
+
+    <div class="gaia-section-heading">
+      <p class="gaia-eyebrow">FROM THE BLOG</p>
+      <h2>Explore the latest</h2>
+      <p>Recent projects, experiments and technical explorations.</p>
+    </div>
+
+    <div class="gaia-card-grid">
+
+      {% include homepage-card.html
+         category="Embedded Systems"
+         heading="Embedded Systems" %}
+
+      {% include homepage-card.html
+         category="FPGA & Digital Design"
+         heading="FPGA & Digital Design" %}
+
+      {% include homepage-card.html
+         category="Computer Architecture"
+         heading="Computer Architecture" %}
+
+    </div>
+
+  </section>
+
+</div>
+

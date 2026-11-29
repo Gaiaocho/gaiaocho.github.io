@@ -1,0 +1,64 @@
+
+{% assign category_posts = site.categories[include.category] | sort: "date" | reverse %}
+{% assign post = category_posts | first %}
+
+<article class="gaia-card">
+
+  {% if post %}
+
+    <a href="{{ post.url | relative_url }}" class="gaia-card__image-link">
+
+      {% assign card_image = post.header.teaser | default: post.header.image %}
+
+      {% if card_image %}
+        <img
+          src="{{ card_image | relative_url }}"
+          alt="{{ post.title | escape }}"
+          class="gaia-card__image"
+          loading="lazy">
+      {% else %}
+        <div class="gaia-card__placeholder">
+          <span>{{ include.heading }}</span>
+        </div>
+      {% endif %}
+
+    </a>
+
+    <div class="gaia-card__content">
+
+      <span class="gaia-card__category">
+        {{ include.heading }}
+      </span>
+
+      <h3>
+        <a href="{{ post.url | relative_url }}">
+          {{ post.title }}
+        </a>
+      </h3>
+
+      <p>
+        {{ post.excerpt | strip_html | normalize_whitespace | truncate: 145 }}
+      </p>
+
+      <a href="{{ post.url | relative_url }}" class="gaia-card__read-more">
+        Read article →
+      </a>
+
+    </div>
+
+  {% else %}
+
+    <div class="gaia-card__placeholder">
+      <span>{{ include.heading }}</span>
+    </div>
+
+    <div class="gaia-card__content">
+      <span class="gaia-card__category">{{ include.heading }}</span>
+      <h3>Coming soon</h3>
+      <p>New articles in this category will appear here.</p>
+    </div>
+
+  {% endif %}
+
+</article>
+
