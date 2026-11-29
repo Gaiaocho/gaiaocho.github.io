@@ -75,6 +75,21 @@ body {
     color: var(--gaia-white);
     font-weight: 700;
   }
+
+  /* Mobile dropdown */
+  .hidden-links {
+    background: var(--gaia-blue);
+    border-color: var(--gaia-blue);
+
+    &:before,
+    &:after {
+      border-color: transparent transparent var(--gaia-blue) transparent;
+    }
+
+    li {
+      border-bottom-color: rgba(255, 255, 255, 0.2);
+    }
+  }
 }
 
 /* =========================================
