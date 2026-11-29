@@ -1,3 +1,16 @@
+---
+title: "Tiny 8 bit CPU on FPGA"
+categories:
+  - Computer Architecture 
+  - FPGA & Digital Design
+tags:
+  - FPGA
+  - RISC
+  - Upduino
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 #  A tiny 8 bit CPU on FPGA
 
 Previously we went through a [Verilog Teardown](2025-09-11-FPGA-Horizons-with-Upduino3.md) where 

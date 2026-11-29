@@ -1,3 +1,15 @@
+---
+title: "Audio DSP at the Edge!"
+categories:
+  - Embedded Systems
+tags:
+  - DSP 
+  - I2S
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Audio DSP at the Edge!
 
 

@@ -1,11 +1,11 @@
 ---
-title: "FRDM-MCXN236 and OV5640"
+title: "frdm-mcxn236 and ov5640"
 categories:
-  - Embedded Systems
+  - embedded systems
 tags:
-  - MCXN236
-  - OV5640
-  - Zephyr
+  - mcxn236
+  - ov5640
+  - zephyr
 header:
   teaser: /assets/images/your-image.jpg
 ---

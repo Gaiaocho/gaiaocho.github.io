@@ -1,3 +1,16 @@
+---
+title: "Debugging I2S Memory issues"
+categories:
+  - Embedded Systems
+tags:
+  - I2S
+  - Audion
+  - Zephyr 
+  - Memory Management
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Debugging I2S Memory issues
 
 For a few days  now I have had this issue where my audio thread's i2s peripheral ran out 

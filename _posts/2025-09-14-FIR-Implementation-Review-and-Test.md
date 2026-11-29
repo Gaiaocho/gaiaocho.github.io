@@ -1,3 +1,14 @@
+---
+title: "Filtering Latency - Encountering a Guardian of the Threshold"
+categories:
+  - Embedded Systems
+tags:
+  - DSP
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 #  Filtering Latency - Encountering a Guardian of the Threshold.
 
 

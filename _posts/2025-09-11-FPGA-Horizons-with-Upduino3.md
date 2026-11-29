@@ -1,3 +1,17 @@
+---
+title: "FPGAs Hmmm, Let's learn by doing"
+categories:
+  - FPGA & Digital Design
+  - Computer Architecture
+tags:
+  - FPGA 
+  - Veriloog
+  - Upduino
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
+
 # FPGAs Hmmm, Let's learn by doing.
 
 I recently received the Upduino 3.1 FPGA board and I am now intent on using this 

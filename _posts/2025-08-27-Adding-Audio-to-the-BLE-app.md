@@ -1,3 +1,16 @@
+---
+title: "Adding Audio capabilities to our BLE application"
+categories:
+  - Embedded Systems
+tags:
+  - BLE
+  - I2S
+  - Zephyr
+  - DMA 
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Adding Audio capabilities to our BLE application. 
 
 

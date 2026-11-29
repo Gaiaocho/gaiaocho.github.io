@@ -1,3 +1,15 @@
+---
+title: "Cortex M4 FPU"
+categories:
+  - embedded systems
+tags:
+  - FPU
+  - ADC
+  - Bare metal
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Using the Analog to Digital Converter with the FPU on the Cortex M4
 
 

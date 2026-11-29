@@ -1,3 +1,14 @@
+---
+title: "FIR Filters for Clap Detection"
+categories:
+  - Embedded Systems
+tags:
+  - DSP
+  - FIR
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # FIR Filters for Clap Detection
 
 ## Core Concepts  

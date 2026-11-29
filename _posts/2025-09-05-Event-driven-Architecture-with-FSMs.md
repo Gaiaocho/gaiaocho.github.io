@@ -1,3 +1,15 @@
+---
+title: "Event Driven Architecture for BLE, Temp and Mic App with FSM"
+categories:
+  - Embedded Systems
+tags:
+  - FSM
+  - Firmware
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Event Driven Architecture for BLE, Temp and Mic App with FSM
 
 ## **Review Current App and Identify Changes**

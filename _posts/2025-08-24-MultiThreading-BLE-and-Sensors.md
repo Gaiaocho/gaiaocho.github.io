@@ -1,3 +1,17 @@
+---
+title: "RTOS Threads, Queues Async BLE & Sensors"
+categories:
+  - Embedded Systems
+  - Computer Architecture
+tags:
+  - Threading
+  - BLE
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
+
 # RTOS Threads, Queues Async BLE & Sensors
 
 ## (15 min) – RTOS Threading in Zephyr.

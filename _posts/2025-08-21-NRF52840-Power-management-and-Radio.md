@@ -1,3 +1,15 @@
+---
+title: "Power Management and Radio Explorations on the NRF52840"
+categories:
+  - Embedded Systems
+tags:
+  - Radio 
+  - BLE
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Power Management and Radio Explorations on the NRF52840
 
 

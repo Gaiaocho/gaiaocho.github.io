@@ -1,3 +1,17 @@
+---
+title: "Demystifying Bluetooth Low Energy with Zephyr"
+categories:
+  - Embedded Systems
+tags:
+  - BLE
+  - Radio
+  - Low Power
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
+
 # Demystifying Bluetooth Low Energy with Zephyr
 
 # Marvin Ouma

@@ -1,3 +1,15 @@
+---
+title: "Heap or Stack"
+categories:
+  - Embedded Systems
+  - Computer Architecture
+tags:
+  - FreeRTOS
+  - RTOS
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # To Stack or To heap FreeRTOS Allocation 
 
 A runbook on how to deal with Heap memory allocation with FreeRTOS. FreeRTOS 

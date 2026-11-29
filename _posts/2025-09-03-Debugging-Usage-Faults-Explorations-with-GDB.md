@@ -1,3 +1,14 @@
+---
+title: "Debugging Usage Faults - Explorations with GDB"
+categories:
+  - Embedded Systems
+tags:
+  - DSP
+  - GDB
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
 # Debugging Usage Faults - Explorations with GDB
 
 ## [Fatal Errors in Zephyr](https://docs.zephyrproject.org/latest/kernel/services/other/fatal.html)

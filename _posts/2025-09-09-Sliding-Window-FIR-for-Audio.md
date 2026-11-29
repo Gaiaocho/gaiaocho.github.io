@@ -1,3 +1,16 @@
+---
+title: "Sliding Window FIR filter for Audio - Designing the Filter"
+categories:
+  - Embedded Systems
+tags:
+  - DSP
+  - FIR
+  - Sliding Window 
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Sliding Window FIR filter for Audio - Designing the Filter
 
 

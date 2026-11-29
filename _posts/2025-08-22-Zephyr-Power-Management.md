@@ -1,3 +1,15 @@
+---
+title: "Power Management in Zephyr"
+categories:
+  - Embedded Systems
+tags:
+  - Low Power
+  - Power Management
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Power Management in Zephyr
 
 Previously on a high level we explored the [NRF52840 and its Radio and Power capabilities](https://gaiaochos.com/2025/08/21/NRF52840-Power-management-and-Radio.html).

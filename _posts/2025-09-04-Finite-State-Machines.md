@@ -1,3 +1,14 @@
+---
+title: "FSM for the BLE Embedded App"
+categories:
+  - Embedded Systems
+tags:
+  - BLE
+  - NRF52840
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
 # FSM for the BLE Embedded App
 
 ## Foundation

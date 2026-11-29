@@ -1,3 +1,15 @@
+---
+title: "Low Power Networking with BLE"
+categories:
+  - Embedded Systems
+tags:
+  - Networking 
+  - BLE
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Low Power Networking with BLE
 
 

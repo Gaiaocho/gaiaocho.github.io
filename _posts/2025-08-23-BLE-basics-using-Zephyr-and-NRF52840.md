@@ -1,3 +1,15 @@
+---
+title: "BLE Basics using Zephyr and NRF52840"
+categories:
+  - Embedded Systems
+tags:
+  - BLE
+  - Netwotking
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # BLE Basics using Zephyr and NRF52840 
 
 Bluetooth Low Energy, 

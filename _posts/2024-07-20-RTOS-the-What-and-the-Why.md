@@ -1,3 +1,16 @@
+---
+title: "RTOS the What? and the Why?"
+categories:
+  - Embedded Systems
+tags:
+  - Zephyr
+  - BareMetal
+  - Real Time
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
+
 # RTOS the What? and the Why?
 
 ```markdown

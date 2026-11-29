@@ -1,3 +1,14 @@
+---
+title: "Implementing Perceptrons and Sigmoid Neurons"
+categories:
+  - Computer Architecture
+tags:
+  - Neural Nets
+  - Processing Units
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # Implementing Perceptrons and Sigmoid Neurons. 
 
 In normal programing we  break down real world problems into discrete steps that

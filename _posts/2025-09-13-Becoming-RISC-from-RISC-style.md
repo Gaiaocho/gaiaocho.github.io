@@ -1,3 +1,18 @@
+---
+title: "Moving towards a RISC Implementation | Multiple GP Registers
+"
+categories:
+  - Computer Architecture
+  - FPGA & Digital Design
+tags:
+  - RISC
+  - Verilog
+  - Lattice ICE40
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
+
 # Moving towards a RISC Implementation | Multiple GP Registers
 
 Previously we modified our RGB Driver code to include a [very simple RISC style CPU](2025-09-12-Building-a-Tiny-CPU-FPGA.md). 

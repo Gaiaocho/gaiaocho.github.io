@@ -1,3 +1,15 @@
+---
+title: "OTA Updates with MCUboot"
+categories:
+  - Embedded Systems
+tags:
+  - NRF52840
+  - McuBoot
+  - Zephyr
+header:
+  teaser: /assets/images/your-image.jpg
+---
+
 # OTA Updates with MCUboot
 
 ### MCUBoot the Basics
