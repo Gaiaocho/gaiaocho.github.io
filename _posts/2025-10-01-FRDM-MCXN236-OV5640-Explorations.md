@@ -1,7 +1,7 @@
 ---
 title: "frdm-mcxn236 and ov5640"
 categories:
-  - embedded systems
+  - Embedded Systems
 tags:
   - mcxn236
   - ov5640
