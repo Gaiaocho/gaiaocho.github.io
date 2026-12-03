@@ -10,7 +10,7 @@ tags:
   - udp
   - zephyr
 header:
-  teaser: /assets/dfu_thumbnail_5.png
+  teaser: /assets/udp_dfu.png
 ---
 
 # Firmware updates over UDP MCUboot & Zephyr
