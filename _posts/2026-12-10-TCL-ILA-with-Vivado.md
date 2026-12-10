@@ -1,7 +1,6 @@
 ---
 title: "No GUI TCL ILA with Vivado for CI & Remote"
 categories:
-  - Computer Architecture
   - FPGA & Digital Design
 tags:
   - TCL
