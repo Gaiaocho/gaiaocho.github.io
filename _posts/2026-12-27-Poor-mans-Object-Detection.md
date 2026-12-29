@@ -37,7 +37,7 @@ within a given color model. In other words, color space defines the gamut of col
 that can be produced by a specific device, such as a monitor.
 Think of terms such as YCrCb, sRGB
 
-We use the color model to describe the colors to the computers, and the color model 
+We use the color model to describe the colors to the computers, and the color space 
 to produce the range of the colors we can produce. Consider the gradient starting from 
 Red going through Blue and ending in Green. Or the other way if you happen to be Little
 Endian. 
