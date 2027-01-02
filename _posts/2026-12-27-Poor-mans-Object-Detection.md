@@ -117,5 +117,5 @@ and information.
 
 
 
-[^1] Video pipelines project 
-[^2] How Racing the beam works
+[^1] Video pipelines project: [cam_to_dvi on Github](https::/github.com/zacck/cam_to_dvi) 
+[^2] How Racing the beam works [projectf ](https://projectf.io/posts/racing-the-beam/)
